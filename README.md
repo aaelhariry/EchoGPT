@@ -16,13 +16,13 @@
 ---
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-success?style=for-the-badge&logo=vercel)](https://echo-gpt-theta.vercel.app)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/kouser-ahamed/EchoGPT)
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/kouser-ahamed/EchoGPT)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/aaelhariry)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/aaelhariry/EchoGPT.git)
 
 | Resource | Link |
 | :--- | :--- |
 | 🚀 **Live Demo Platform** | [https://echo-gpt-theta.vercel.app](https://echo-gpt-theta.vercel.app) |
-| 💻 **Source Code Repository** | [https://github.com/kouser-ahamed/EchoGPT](https://github.com/kouser-ahamed/EchoGPT) |
+| 💻 **Source Code Repository** | [https://github.com/aaelhariry/EchoGPT.git](https://github.com/aaelhariry/EchoGPT.git) |
 
 ---
 
@@ -118,12 +118,9 @@ The model catalogue is defined in [`src/data/models.ts`](./src/data/models.ts) a
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kouser-ahamed/EchoGPT.git
+git clone https://github.com/aaelhariry/EchoGPT.git
 cd EchoGPT
 ```
-
-> Already have a checkout? The canonical source lives at [github.com/kouser-ahamed/EchoGPT](https://github.com/kouser-ahamed/EchoGPT) — fork it there to contribute.
-
 ### 2. Install dependencies
 
 ```bash
@@ -153,9 +150,6 @@ VITE_AI_API_KEY=your-key-here
 ```bash
 npm run dev
 ```
-
-Open the URL printed by Vite (default <http://localhost:5173>).
-
 > Running it locally is optional — the deployed build is already live at [echo-gpt-theta.vercel.app](https://echo-gpt-theta.vercel.app).
 
 ### 5. Verify a production build
@@ -275,7 +269,7 @@ Released under the **MIT License**.
 ```text
 MIT License
 
-Copyright (c) 2026 Kouser Ahamed
+Copyright (c) 2026 ahmedatttef
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -302,20 +296,11 @@ SOFTWARE.
 
 ## 👥 Credits
 
-- **Created by** [Kouser Ahamed](https://github.com/kouser-ahamed) — <kouserahamed.cse.diu@gmail.com>
+- **Created by** [ahmedatttef](https://github.com/aaelhariry) — <ahmedatttef32@gmail.com>
 - Built for the **AppifyDevs** Frontend Software Engineering Internship evaluation.
 - Design reference and inspiration: the EchoGPT platform at [echogpt.live](https://echogpt.live/).
 
 ---
-
-## 🔗 Project Links
-
-| Resource | Link |
-| :--- | :--- |
-| 🚀 **Live Demo Platform** | [https://echo-gpt-theta.vercel.app](https://echo-gpt-theta.vercel.app) |
-| 💻 **Source Code Repository** | [https://github.com/kouser-ahamed/EchoGPT](https://github.com/kouser-ahamed/EchoGPT) |
-| 🐛 **Report an Issue** | [github.com/kouser-ahamed/EchoGPT/issues](https://github.com/kouser-ahamed/EchoGPT/issues) |
-| ⭐ **Star the Project** | [github.com/kouser-ahamed/EchoGPT](https://github.com/kouser-ahamed/EchoGPT/stargazers) |
 
 <p align="center">
   <em>Made with React, TypeScript, and an unreasonable number of model tabs.</em>
