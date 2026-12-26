@@ -15,13 +15,13 @@
 
 ---
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-success?style=for-the-badge&logo=vercel)](https://echo-gpt-theta.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-success?style=for-the-badge&logo=vercel)](https://echo-gpt.vercel.app/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/aaelhariry)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/aaelhariry/EchoGPT.git)
 
 | Resource | Link |
 | :--- | :--- |
-| 🚀 **Live Demo Platform** | [https://echo-gpt-theta.vercel.app](https://echo-gpt-theta.vercel.app) |
+| 🚀 **Live Demo Platform** | [https://echo-gpt.vercel.app/](https://echo-gpt.vercel.app/) |
 | 💻 **Source Code Repository** | [https://github.com/aaelhariry/EchoGPT.git](https://github.com/aaelhariry/EchoGPT.git) |
 
 ---
@@ -150,7 +150,7 @@ VITE_AI_API_KEY=your-key-here
 ```bash
 npm run dev
 ```
-> Running it locally is optional — the deployed build is already live at [echo-gpt-theta.vercel.app](https://echo-gpt-theta.vercel.app).
+> Running it locally is optional — the deployed build is already live at [https://echo-gpt.vercel.app/](https://echo-gpt.vercel.app).
 
 ### 5. Verify a production build
 
@@ -298,7 +298,7 @@ SOFTWARE.
 
 - **Created by** [ahmedatttef](https://github.com/aaelhariry) — <ahmedatttef32@gmail.com>
 - Built for the **AppifyDevs** Frontend Software Engineering Internship evaluation.
-- Design reference and inspiration: the EchoGPT platform at [echogpt.live](https://echogpt.live/).
+- Design reference and inspiration: the EchoGPT platform at [echogpt.live](https://echo-gpt.vercel.app/).
 
 ---
 
